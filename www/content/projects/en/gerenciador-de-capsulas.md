@@ -1,11 +1,12 @@
 ---
 title: Minhas Cápsulas
 summary: >-
-  A personal catalog of Dolce Gusto capsules, with how to brew each flavor and stock tracking.
-  Plain JavaScript with Google sign-in and data in Firestore, published on GitHub Pages and
-  co-developed using Claude Code.
+  A personal catalog of Dolce Gusto capsules, with how to brew each flavor, stock tracking with
+  undo and JSON backup. React with Vite, Google sign-in and data in Firestore, installable and
+  working offline (PWA); published on GitHub Pages through GitHub Actions and co-developed using
+  Claude Code.
 category: Web
-technologies: [JavaScript, HTML, CSS, Firebase Authentication, Firestore, GitHub Pages]
+technologies: [React, Vite, JavaScript, CSS, PWA, Firebase Authentication, Firestore, GitHub Actions, GitHub Pages]
 repository: https://github.com/dancarvalhodev/gerenciador-de-capsulas
 url: https://dancarvalhodev.github.io/gerenciador-de-capsulas/
 order: 6
