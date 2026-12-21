@@ -57,12 +57,12 @@ skills:
       - parsers for XML and FEBRABAN standard files
       - MVC
   - group: Front end
-    items: [JavaScript, HTML5, CSS, Tailwind CSS, jQuery, Bootstrap, UI/UX]
+    items: [JavaScript, React, Inertia, Vite, HTML5, CSS, Tailwind CSS, jQuery, Bootstrap, PWA, UI/UX]
   - group: Databases
     items: [MySQL (high availability), PostgreSQL, Redis]
   - group: Testing and quality
     items:
-      - automated testing with PHPUnit, Pest and Codeception
+      - automated testing with PHPUnit, Pest, Codeception and Vitest
       - PHPStan
       - Larastan
       - PHP-CS-Fixer
